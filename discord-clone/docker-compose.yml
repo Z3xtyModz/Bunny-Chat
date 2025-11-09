@@ -1,0 +1,30 @@
+version: '3.8'
+services:
+  mongo:
+    image: mongo:6
+    restart: unless-stopped
+    volumes:
+      - mongo-data:/data/db
+    ports:
+      - "27017:27017"
+
+  server:
+    build: ./server
+    environment:
+      - PORT=4000
+      - MONGO_URI=mongodb://mongo:27017/discord_clone
+      - JWT_SECRET=change_this_to_a_secure_random_string
+    ports:
+      - "4000:4000"
+    depends_on:
+      - mongo
+
+  client:
+    build: ./client
+    ports:
+      - "5173:5173"
+    depends_on:
+      - server
+
+volumes:
+  mongo-data:

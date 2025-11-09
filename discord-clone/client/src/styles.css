@@ -1,0 +1,13 @@
+body { font-family: Inter, system-ui, Arial; margin:0; height:100vh; }
+.app { display:flex; height:100vh; }
+.sidebar { width:260px; background:#2f3136; color:white; padding:12px; }
+.content { flex:1; background:#36393f; color:white; padding:12px; }
+.server-card { background:#202225; padding:8px; margin:6px 0; border-radius:6px; cursor:pointer; }
+.placeholder { color:#b9bbbe; padding:40px; }
+.auth { max-width:360px; margin:40px auto; background:#202225; padding:20px; border-radius:8px; color:white; }
+.auth input { width:100%; padding:8px; margin:8px 0; border-radius:6px; border:1px solid #333; background:#2f3136; color:white; }
+.auth button { padding:8px 12px; border-radius:6px; border:none; background:#5865f2; color:white; cursor:pointer; }
+.messages { height:60vh; overflow:auto; background:#2f3136; padding:8px; border-radius:6px; }
+.msg { padding:6px 4px; border-bottom:1px solid rgba(255,255,255,0.03); }
+.composer { display:flex; gap:8px; margin-top:8px; }
+.composer input { flex:1; padding:8px; border-radius:6px; border:1px solid #333; background:#202225; color:white; }
